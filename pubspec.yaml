@@ -1,0 +1,38 @@
+name: ecoscanner
+description: "A new Flutter project."
+
+# Prevent accidental publishing to pub.dev
+publish_to: "none"
+
+# Version and build number
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+# Dependencies your app uses
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # For iOS-style icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lint rules for better coding practices
+  flutter_lints: ^5.0.0
+
+# Flutter-specific configuration
+flutter:
+  # Ensures Material icons are included
+  uses-material-design: true
+
+  # Add your assets (images, icons, etc.)
+  assets:
+    - assets/images/3R.jpeg
+    - assets/images/eco.jpg
+    # You can also include entire folders like this:
+    # - assets/images/
